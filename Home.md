@@ -25,7 +25,22 @@ In deze sprint is het van belang om aan de gemaakte afspraken te houden in Style
 
 * Derde verandering dat ik heb moeten aanpassen zijn alle componenten een border-radius geven van 5px.
 
+![image](https://user-images.githubusercontent.com/112856590/213928715-43cf6f4b-bdba-419d-8d90-29838c035096.png)
+
+* Vierde verandering is de footer die ik ook heb aangepast op de huisstijl van buurtcampus maar dan in het groen.
+
+![image](https://user-images.githubusercontent.com/112856590/213929322-fedaf097-e141-4e9a-810e-837c3b2d02b7.png)
+
 
 ## Integreren 
 
+Binnen de integratiefase heb ik een nieuwe live versie van mijn website via Github online gezet. 
+
+Mijn live link: https://jtoufik.github.io/look-and-feel-corporate-identity/overview.html
+
+
 ## Testen
+
+Mijn website was nog niet helemaal afgerond dus heb hem nog niet goed kunnen testen, maar heb wel een lighthouse test gedaan en die gaf mij ook punten wat ik nog kon verbeteren.
+
+![image](https://user-images.githubusercontent.com/112856590/213930081-1a241866-31eb-425e-866d-d8230f9187ca.png)
