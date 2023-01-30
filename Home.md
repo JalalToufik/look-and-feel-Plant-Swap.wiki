@@ -1,5 +1,7 @@
 ## Analyseren
 
+Tijdens deze fase hadden we de keuze om te veranderen van user-story maar ik heb bewust gekozen voor een soort gelijke story zo dat ik mijn ontwerp verder kon ontwikkelen.
+
 **Mijn user story:** Als bewoner van Amsterdam-Oost wil ik duidelijk kunnen inzien, waar ik stekjes op een fysieke locatie kan ophalen, brengen of ruilen.
 
 ## Ontwerpen
